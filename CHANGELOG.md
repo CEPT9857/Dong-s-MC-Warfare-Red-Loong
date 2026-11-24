@@ -149,3 +149,4 @@ release——2026/09/09
 - 修复了**pack.mcmeta**没有翻译键的BUG
 - 更新了许可证外链，使其正确的指向CC BY-NC-SA 4.0
 - 修复了CHANGELOG少了个N的BUG
+- 修复了README中把**冬季战场**误译为Winter battlefield的BUG

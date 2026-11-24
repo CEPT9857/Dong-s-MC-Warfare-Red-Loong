@@ -14,5 +14,5 @@
 
 # Welcome to Dong's MC Warfare!
 Thank you for choosing the **Dong's MC Warfare : Red Loong Pack** resource pack! We allow you to refer to us simply as **Red Loong**.
-- This resource pack is designed to create a gaming experience with distinctly Chinese characteristics in a winter battlefield setting.
+- This resource pack is designed to create a gaming experience with distinctly Chinese characteristics in a Dong's MC Warfare setting.
 - It is based on **CE's MC Warfare v1.0.6**. When using this pack, be sure to load both this resource pack and **CE's MC Warfare v1.0.6 or newer versions** at the same time, and set this resource pack's priority to the highest.
