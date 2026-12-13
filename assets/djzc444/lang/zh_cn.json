@@ -71,6 +71,10 @@
 	"djzc.armor_heavy_chestplate":"防弹衣",
 	"djzc.armor_heavy_helmet":"防弹头盔",
 	"djzc.armor_heavy_leggings":"防爆护腿",
+	"djzc.armor_cbrn_helmet":"FMJ05型防毒面具",
+	"djzc.armor_cbrn_chestplate":"FFY03型防化上衣",
+	"djzc.armor_cbrn_leggings":"FFY03型防化裤",
+	"djzc.armor_cbrn_boots":"FFY03型防毒胶靴",
 	"djzc.elytra_ltjd":"威龙之翼",
 	"djzc.elytra_ltjd.desc":"威龙在天，龙当然比猛禽厉害",
 
